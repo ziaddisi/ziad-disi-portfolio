@@ -1,0 +1,25 @@
+
+.app {
+  --navbar-bg: #101827;
+  --page-bg: #111c2e;
+  --section-bg: #172b4d;
+  --text-color: #f8fafc;
+  --secondary-text: #aebdd0;
+  --border-color: #334155;
+  --button-bg: #1e293b;
+
+  min-height: 100vh;
+  background: var(--page-bg);
+  color: var(--text-color);
+  transition: background 0.3s, color 0.3s;
+}
+
+.app.light {
+  --navbar-bg: #ffffff;
+  --page-bg: #f1f5f9;
+  --section-bg: #ffffff;
+  --text-color: #172033;
+  --secondary-text: #64748b;
+  --border-color: #dbe3ee;
+  --button-bg: #f8fafc;
+}
